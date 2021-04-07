@@ -4,4 +4,4 @@ This is the main page.
 
 Another Edit from repo.
 
-Main Page Edit from wiki 6.
+Main Page Edit from wiki 7.
