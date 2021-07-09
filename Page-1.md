@@ -1,6 +1,6 @@
 # Wiki Page Markdown
 
-Test
+Test 2
 
 ## Heading 2
 
